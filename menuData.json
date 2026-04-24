@@ -1,0 +1,790 @@
+[
+  {
+    "id": "chefs-special",
+    "title": "Chef's Special",
+    "items": [
+      {
+        "image": "img/chefs special/White Biryani - Gloriously aromatic and EASY!.jpg",
+        "name": "White Biryani",
+        "desc": "A mild and creamy biryani prepared with fragrant rice, subtle spices, and a rich white gravy\r\n                        base."
+      },
+      {
+        "image": "img/chefs special/Beef Biryani Recipe.jpg",
+        "name": "Beef Biryani",
+        "desc": "Aromatic basmati rice layered with tender beef and traditional spices, slow-cooked to\r\n                        perfection."
+      },
+      {
+        "image": "img/chefs special/Mutton Korma with a Special Spice Blend (2).jpg",
+        "name": "Mutton Qorma",
+        "desc": "Tender mutton slow-cooked in a rich, aromatic gravy with traditional spices for a deep and\r\n                        authentic flavor."
+      },
+      {
+        "image": "img/beefqorma.jpg",
+        "name": "Beef Qorma",
+        "desc": "Slow-cooked beef in a rich, spiced gravy, finished with traditional aromas and deep flavors."
+      },
+      {
+        "image": "img/desi/download (31).jpg",
+        "name": "Nargisi Koftay",
+        "desc": "Soft minced beef meatballs simmered in a classic masala curry with a perfect balance of\r\n                        spices."
+      }
+    ]
+  },
+  {
+    "id": "appetizers",
+    "title": "Appetizers & Starters",
+    "items": [
+      {
+        "image": "img/appetizers/corn soup.jpg",
+        "name": "Corn Soup",
+        "desc": "A comforting soup made with sweet corn, light seasoning, and a smooth, hearty texture."
+      },
+      {
+        "image": "img/appetizers/Quick and Easy Hot and Sour Soup Recipe - Recipe By Me.jpg",
+        "name": "Hot n Sour Soup",
+        "desc": "A flavorful blend of spices, vegetables, and tangy heat for a bold and refreshing start."
+      },
+      {
+        "image": "img/appetizers/Chinese Prawn Crackers 200g - 200g.jpg",
+        "name": "Crackers",
+        "desc": "Light and crispy crackers served as a perfect crunchy side with soups and starters."
+      },
+      {
+        "image": "img/appetizers/download (25).jpg",
+        "name": "Dynamite Chicken",
+        "desc": "Crispy fried chicken tossed in a creamy, spicy dynamite sauce for an explosive taste."
+      },
+      {
+        "image": "img/appetizers/Crispy Fried Wontons_ A Crunchy Treat for Every Meal.jpg",
+        "name": "Wonton",
+        "desc": "Crispy fried wontons filled with seasoned chicken, served hot and crunchy."
+      },
+      {
+        "image": "img/appetizers/Lebanese cheese rolls.jpg",
+        "name": "Cheese Roll",
+        "desc": "Golden-fried rolls stuffed with melted cheese and mild spices for a creamy crunch."
+      },
+      {
+        "image": "img/appetizers/download (28).jpg",
+        "name": "One Bite Samosa",
+        "desc": "Mini samosas packed with flavorful filling, perfect for a quick and tasty bite."
+      },
+      {
+        "image": "img/appetizers/mint roll.jpg",
+        "name": "Mint Roll",
+        "desc": "Soft roll filled with seasoned chicken, fresh vegetables, and a refreshing mint sauce for a cool,\r\n                        flavorful bite."
+      },
+      {
+        "image": "img/appetizers/download (29).jpg",
+        "name": "Welcome Drinks",
+        "desc": "Refreshing chilled beverages served to warmly welcome your guests with style and freshness."
+      }
+    ]
+  },
+  {
+    "id": "desi",
+    "title": "Traditional Pakistan Cuisine",
+    "items": [
+      {
+        "image": "img/desi/Chicken Karahi.jpg",
+        "name": "Karahi",
+        "desc": "A classic Pakistani dish cooked in a traditional karahi with fresh tomatoes, green chilies, and\r\n                        bold spices for a rich, authentic flavor."
+      },
+      {
+        "image": "img/desi/whitekarahi.jpg",
+        "name": "White Karahi",
+        "desc": "Creamy white gravy karahi cooked with tender meat and mild spices for a smooth taste."
+      },
+      {
+        "image": "img/desi/Gemini_Generated_Image_galdsggaldsggald.png",
+        "name": "Green Karahi",
+        "desc": "Fresh green chilies and herbs blended into a spicy karahi with bold desi flavors."
+      },
+      {
+        "image": "img/desi/mutton karahi.jpg",
+        "name": "Live Karahi",
+        "desc": "Freshly prepared karahi cooked live for guests, ensuring ultimate freshness and aroma."
+      },
+      {
+        "image": "img/desi/Loading___.jpg",
+        "name": "Qorma",
+        "desc": "A rich and flavorful curry cooked with traditional spices and slow-simmered gravy."
+      },
+      {
+        "image": "img/desi/Shahi White Chicken Korma Recipe - Hinz Cooking.jpg",
+        "name": "White Qorma",
+        "desc": "A mild and creamy qorma made with yogurt, cream, and subtle spices for a smooth taste."
+      },
+      {
+        "image": "img/desi/shahi qorma.jpg",
+        "name": "Shahi Qorma",
+        "desc": "A royal-style qorma prepared with creamy texture, aromatic spices, and premium ingredients."
+      },
+      {
+        "image": "img/desi/handi.jpg",
+        "name": "Handi",
+        "desc": "Slow-cooked curry prepared in a traditional handi, rich in flavor and aroma."
+      },
+      {
+        "image": "img/desi/Chicken Makhani Achari __ Hyderabadi Style __ Yummy! Easy to Make.jpg",
+        "name": "Makhni Handi",
+        "desc": "A creamy butter-based gravy cooked with tender meat and mild spices."
+      },
+      {
+        "image": "img/desi/Authentic Achar Gosht.jpg",
+        "name": "Achar Gosht",
+        "desc": "Tender meat cooked in tangy pickle-inspired spices for a bold and spicy flavor."
+      },
+      {
+        "image": "img/desi/Karahi Gosht (With Beef).jpg",
+        "name": "Stew",
+        "desc": "Light yet flavorful meat stew cooked with slow-simmered spices and rich broth."
+      },
+      {
+        "image": "img/desi/Instant pot Haleem.jpg",
+        "name": "Haleem",
+        "desc": "A hearty blend of lentils, wheat, and meat cooked to a smooth, rich consistency."
+      },
+      {
+        "image": "img/desi/Mutton Kofta Curry.jpg",
+        "name": "Koftay",
+        "desc": "Soft minced meat balls cooked in a classic spiced curry."
+      },
+      {
+        "image": "img/desi/Restaurant Style Chicken Malai Kofta with White Gravy  Semi Dry Chicken Meatball Curry At Home _.jpg",
+        "name": "White Koftay",
+        "desc": "Mild and creamy koftay simmered in a rich white gravy."
+      },
+      {
+        "image": "img/desi/download (31).jpg",
+        "name": "Nargisi Koftay",
+        "desc": "Classic koftay with a boiled egg center, cooked in a rich curry."
+      },
+      {
+        "image": "img/desi/Hari Mirch Keema _ Qeema Recipe _ Ramadan Special _ Sehri Recipe _ Delhi To Lahore.jpg",
+        "name": "Hari Mirch Qeema",
+        "desc": "Spicy minced meat cooked with fresh green chilies for an extra kick."
+      },
+      {
+        "image": "img/desi/Pakistani Dum ka Keema - Spicy Smoked Ground Beef.jpg",
+        "name": "Dum Qeema",
+        "desc": "Slow-cooked minced meat sealed with spices for deep, authentic flavor."
+      },
+      {
+        "image": "img/desi/Katakat-Recipe (1).jpg",
+        "name": "Live Katakat",
+        "desc": "Freshly prepared live on the spot, a traditional mix of organ meats stir-fried with spices for an\r\n                        authentic street-style experience."
+      }
+    ]
+  },
+  {
+    "id": "rice",
+    "title": "Biryani & Rice Dishes",
+    "items": [
+      {
+        "image": "img/rice/Chicken Dum Biryani Recipe.jpg",
+        "name": "Biryani",
+        "desc": "A traditional rice dish cooked with aromatic spices and perfectly seasoned meat."
+      },
+      {
+        "image": "img/chefs special/White Biryani - Gloriously aromatic and EASY!.jpg",
+        "name": "White Biryani",
+        "desc": "A smooth and mildly spiced biryani offering a rich yet delicate flavor profile."
+      },
+      {
+        "image": "img/rice/_Sindhi Biryani_ A Spicy Celebration of Flavor and Heritage_.jpg",
+        "name": "Sindhi Biryani",
+        "desc": "A spicy and tangy biryani loaded with bold flavors, green chilies, and potatoes."
+      },
+      {
+        "image": "img/rice/Authentic Mughlai Chicken Biryani Recipe – Dum Style with Saffron Rice & Fried Onions.jpg",
+        "name": "Zafran Biryani",
+        "desc": "Premium biryani infused with saffron aroma, giving it a royal taste and golden color."
+      },
+      {
+        "image": "img/rice/Best Yakhni Pulao Recipe (Mutton Pulao) - Cubes N Juliennes.jpg",
+        "name": "Yakhni Pulao",
+        "desc": "Fragrant rice cooked in rich meat stock, offering a light yet flavorful taste."
+      },
+      {
+        "image": "img/rice/Shahi Hyderabadi Pulao.jpg",
+        "name": "Hyderabadi Pulao",
+        "desc": "Aromatic rice cooked with traditional Hyderabadi spices for a balanced and rich flavor."
+      },
+      {
+        "image": "img/rice/Afghan Qabli Pulao with Lamb.jpg",
+        "name": "Afghani Pulao",
+        "desc": "Mildly spiced rice cooked with tender meat, dry fruits, and authentic Afghan flavors."
+      },
+      {
+        "image": "img/rice/Zarda (Sweet Rice).jpg",
+        "name": "Zarda",
+        "desc": "Sweet saffron rice with nuts and dried fruits, a festive classic."
+      }
+    ]
+  },
+  {
+    "id": "chinese",
+    "title": "Chinese Pan-Asian Cuisine",
+    "items": [
+      {
+        "image": "img/chinese/fried rice.jpg",
+        "name": "Fried Rice",
+        "desc": "Wok-fried rice cooked with vegetables, eggs, and light seasoning for a classic taste."
+      },
+      {
+        "image": "img/chinese/shashlik.jpg",
+        "name": "Chicken Shashlik",
+        "desc": "Juicy chicken cubes grilled or stir-fried with onions, capsicum, and a sweet chili sauce."
+      },
+      {
+        "image": "img/chinese/chilli.jpg",
+        "name": "Chicken Chilli",
+        "desc": "Crispy chicken cooked in a spicy, tangy sauce with bell peppers and onions."
+      },
+      {
+        "image": "img//chinese/beef.jpg",
+        "name": "Beef Chilli",
+        "desc": "Tender beef strips stir-fried in a bold chili sauce with fresh vegetables."
+      },
+      {
+        "image": "img/chinese/singa.jpg",
+        "name": "Singaporean Rice",
+        "desc": "A flavorful combination of spiced rice served with noodles, chicken, and savory gravy."
+      },
+      {
+        "image": "img/chinese/vegetable chowmein.jpg",
+        "name": "Vegetable Chowmein",
+        "desc": "A colorful mix of stir-fried noodles and fresh vegetables seasoned with light Asian spices."
+      },
+      {
+        "image": "img/chinese/chicken.jpg",
+        "name": "Chicken Chowmein",
+        "desc": "Stir-fried noodles tossed with tender chicken, fresh vegetables, and flavorful sauces."
+      }
+    ]
+  },
+  {
+    "id": "bbq",
+    "title": "BBQ & Grilled Items",
+    "items": [
+      {
+        "image": "img/bbq/Air Fryer Chicken Tikka_ 5 Reasons You’ll Love It.jpg",
+        "name": "Chicken Tikka",
+        "desc": "Juicy chicken marinated in traditional spices and grilled over open flame."
+      },
+      {
+        "image": "img/bbq/Bihari Boti Kabab.jpg",
+        "name": "Bihari Tikka",
+        "desc": "Tender chicken marinated in Bihari spices for a smoky and rich taste."
+      },
+      {
+        "image": "img/bbq/Hariyali Chicken Tikka _ Green Chicken Tikka Kebab.jpg",
+        "name": "Green Tikka",
+        "desc": "Fresh herb and green chili marinated chicken with a vibrant, spicy flavor."
+      },
+      {
+        "image": "img/bbq/Kalmi chicken - Sabby Chicken, Shalimar Bagh.jpg",
+        "name": "Malai Tikka",
+        "desc": "Creamy and mild chicken tikka with a soft, juicy texture."
+      },
+      {
+        "image": "img/bbq/Lebanese Tikka.jpeg",
+        "name": "Lebanese Tikka",
+        "desc": "Tender chicken marinated in Middle Eastern spices and grilled for a mild, aromatic flavor."
+      },
+      {
+        "image": "img/bbq/balochi tikka.jpg",
+        "name": "Balochi Tikka",
+        "desc": "Traditionally marinated chicken grilled over open flame for a smoky, bold taste."
+      },
+      {
+        "image": "img/bbq/american tikka.jpg",
+        "name": "American Tikka",
+        "desc": "A fusion-style tikka with mild seasoning and grilled perfection."
+      },
+      {
+        "image": "img/bbq/Tandoori Chicken Tikka Skewers.jpg",
+        "name": "Shahi Tikka",
+        "desc": "Royal-style tikka prepared with rich spices and creamy marinade for a luxurious flavor."
+      },
+      {
+        "image": "img/bbq/Plate N Platter.jpg",
+        "name": "Fish Tikka",
+        "desc": "Fresh fish marinated in spices and grilled for a light, smoky taste."
+      },
+      {
+        "image": "img/bbq/Bihari Kabab.jpg",
+        "name": "Bihari Kabab",
+        "desc": "Juicy beef chunks grilled with traditional spices and smoky flavor."
+      },
+      {
+        "image": "img/bbq/What Are Bihari Kebabs_.jpg",
+        "name": "Bihari Boti",
+        "desc": "Tender beef strips marinated in Bihari spices and grilled to perfection."
+      },
+      {
+        "image": "img/bbq/Pakistani Gola Kabab.jpg",
+        "name": "Gola Kabab",
+        "desc": "Soft and juicy minced meat kababs with rich desi seasoning."
+      },
+      {
+        "image": "img/bbq/download (32).jpg",
+        "name": "Seekh Kabab",
+        "desc": "Soft minced meat balls cooked in a classic spiced curry."
+      },
+      {
+        "image": "img/bbq/Chicken Reshmi Kabab.jpg",
+        "name": "Reshmi Kabab",
+        "desc": "Soft and silky kababs made with finely minced meat and mild spices."
+      },
+      {
+        "image": "img/bbq/Sizzle into deliciousness! 🍢🤤 This juicy kebab is calling your name_.jpg",
+        "name": "Turkish Kabab",
+        "desc": "Flavorful grilled kababs inspired by traditional Turkish-style seasoning."
+      },
+      {
+        "image": "img/bbq/Chicken Angara Kabab _ Angara Kabab (Video) » Foodies Terminal.jpg",
+        "name": "Angara Kabab",
+        "desc": "Spicy grilled kababs infused with smoky charcoal flavor for a bold, fiery taste."
+      },
+      {
+        "image": "img/bbq/Chicken Fried Kebabs Recipe By Mayank Lall.jpg",
+        "name": "Fried Kabab",
+        "desc": "Crispy on the outside and juicy inside, perfectly fried kababs with rich seasoning."
+      },
+      {
+        "image": "img/bbq/Easy Shami Kebab (Instant Pot and__Stovetop).jpg",
+        "name": "Shami Kabab",
+        "desc": "Soft and tender lentil-and-meat kababs, lightly pan-fried for a classic traditional flavor."
+      },
+      {
+        "image": "img/bbq/cheese kabab.jpg",
+        "name": "Cheese Kabab",
+        "desc": "Juicy kababs filled with melted cheese for a creamy and indulgent bite."
+      },
+      {
+        "image": "img/bbq/jyothi-rajesh145694710956d73fa4d45c3.jpg",
+        "name": "Chicken Chops",
+        "desc": "Marinated chicken chops grilled or fried to perfection with a crispy exterior and juicy center."
+      }
+    ]
+  },
+  {
+    "id": "fried",
+    "title": "Fried Snacks",
+    "items": [
+      {
+        "image": "img/fried/Screenshot-2025-12-21-093549.jpg",
+        "name": "Fried Fish",
+        "desc": "Crispy fried fish seasoned with special spices, served hot and golden."
+      },
+      {
+        "image": "img/fried/Lahori-Fried-Fish-Sugar-Spice-More.jpg",
+        "name": "Lahori Fish",
+        "desc": "Traditional Lahori-style fish marinated in bold spices and deep-fried to perfection."
+      },
+      {
+        "image": "img/fried/Chicken-Dhaka-Soft-_-Dhaka-Chicken-Roast-_-चिकन-ढाका-सोफ़े-_-ढाका-चिकन-फ्राई-_-Chef-Shah-Nawaz-658x1024.jpg",
+        "name": "Dhaka Chicken",
+        "desc": "Spicy and crispy fried chicken prepared in authentic Dhaka-style seasoning."
+      },
+      {
+        "image": "img/fried/WhatsApp Image 2025-12-19 at 7.21.06 PM.jpeg",
+        "name": "Al akeev",
+        "desc": "Rich and flavorful fried specialty prepared with unique spices and tender meat."
+      },
+      {
+        "image": "img/fried/apbg.png",
+        "name": "Chicken Aelo Pelo",
+        "desc": "Crispy fried chicken and potatoes tossed in a spicy, tangy sauce."
+      },
+      {
+        "image": "img/fried/🥗-Chicken-Arabian-Puff🥗.jpg",
+        "name": "Arabian Puff",
+        "desc": "Light and flaky puff pastry filled with savory chicken and spices."
+      },
+      {
+        "image": "img/fried/SooperChef-on-Instagram_-Follow_-@sooperchef-Chicken-steam-roast-recipe-is-here-to-make-perfect-juicy-chicken-at-home-with-simple-ingredients_-A-recipe-which-even….jpg",
+        "name": "Chicken Steam",
+        "desc": "Soft and juicy steamed chicken cooked with light seasoning for a healthy taste."
+      },
+      {
+        "image": "img/fried/mutton steam.jpg",
+        "name": "Mutton Steam",
+        "desc": "Tender mutton steamed with mild spices to retain natural flavor and juiciness."
+      },
+      {
+        "image": "img/fried/Gemini_Generated_Image_avcy6oavcy6oavcy.png",
+        "name": "Foiled Steam",
+        "desc": "Steamed meat cooked in foil with herbs and spices for enhanced aroma and moisture."
+      },
+      {
+        "image": "img/fried/chaanp fry.jpg",
+        "name": "Chaanp Fry",
+        "desc": "Crispy fried chops seasoned with traditional spices for a rich taste."
+      },
+      {
+        "image": "img/fried/Light-Crispy-Japanese-Chicken-Tempura.jpg",
+        "name": "Chicken Tempura",
+        "desc": "Lightly battered chicken fried until crispy, served with dipping sauce."
+      },
+      {
+        "image": "img/fried/Gemini_Generated_Image_802x56802x56802x-1.png",
+        "name": "Chicken Cheese Tempura",
+        "desc": "Crispy tempura chicken filled with melted cheese for a creamy crunch."
+      },
+      {
+        "image": "img/fried/Tempura-de-Crevettes-Parfaite-–-Recette-Rapide-et-Facile--150x150.jpg",
+        "name": "Prawn Tempura",
+        "desc": "Fresh prawns coated in light batter and fried until golden and crispy."
+      },
+      {
+        "image": "img/fried/Gemini_Generated_Image_mnot8imnot8imnot.png",
+        "name": "Prawn Cheese Tempura",
+        "desc": "Juicy prawns stuffed with cheese and fried in crispy tempura coating."
+      },
+      {
+        "image": "img/fried/ChatGPT-Image-Dec-21-2025-07_29_31-AM.jpg",
+        "name": "Cheese Cone",
+        "desc": "Crunchy cone filled with creamy melted cheese for a rich bite."
+      },
+      {
+        "image": "img/fried/ChatGPT-Image-Dec-21-2025-07_26_00-AM-768x768.jpg",
+        "name": "Cheese Donut",
+        "desc": "Soft fried donuts filled with warm, melted cheese."
+      },
+      {
+        "image": "img/fried/download-1-1.jpg",
+        "name": "Fried Sandwich",
+        "desc": "Golden fried sandwich stuffed with flavorful filling and cheese."
+      },
+      {
+        "image": "img/fried/Crispy-Oven-Fried-Chicken-Wings_-Your-Go-To-Recipe.jpg",
+        "name": "Chicken Wings",
+        "desc": "Crispy fried chicken wings seasoned to perfection."
+      },
+      {
+        "image": "img/fried/Chapli-Kabab-_-KakesKosmos.jpg",
+        "name": "Chapli Kabab",
+        "desc": "Flat minced meat kababs shallow-fried with traditional spices."
+      },
+      {
+        "image": "img/fried/ChatGPT-Image-Dec-21-2025-07_38_31-AM.jpg",
+        "name": "Daal Kachori",
+        "desc": "Crispy stuffed kachori filled with spiced lentils for a classic desi snack."
+      }
+    ]
+  },
+  {
+    "id": "sweet",
+    "title": "Desserts & Sweets",
+    "items": [
+      {
+        "image": "img/sweets/Pakistani-Rice-Kheer-Recipe-_-Masala-Secret.jpg",
+        "name": "Kheer",
+        "desc": "Traditional rice pudding cooked in milk and gently sweetened for a classic taste."
+      },
+      {
+        "image": "img/sweets/Badam-Ki-Kheer.jpg",
+        "name": "Zafrani Kheer",
+        "desc": "Premium kheer infused with saffron for a rich aroma and royal flavor."
+      },
+      {
+        "image": "img/sweets/Shahi-Rabri-Kheer-Recipe-_-Creamy-Rice-Pudding-_-Quick-Indian-Dessert-_-Mantras-Home-Kitchen.jpg",
+        "name": "Rabri Kheer",
+        "desc": "Creamy kheer topped with thick rabri for extra richness and indulgence."
+      },
+      {
+        "image": "img/sweets/Doodh-Dulari.jpg",
+        "name": "Doodh Dulari",
+        "desc": "A delightful milk-based dessert blended with vermicelli, dry fruits, and cream."
+      },
+      {
+        "image": "img/sweets/Lab-e-Shireen.jpg",
+        "name": "Lab e Shereen",
+        "desc": "A colorful dessert made with cream, fruits, and sweet vermicelli."
+      },
+      {
+        "image": "img/sweets/Gemini_Generated_Image_dxzca7dxzca7dxzc.jpg",
+        "name": "Crunch Cherry",
+        "desc": "A creamy layered dessert with a crunchy texture and sweet cherry flavor for a refreshing finish."
+      },
+      {
+        "image": "img/sweets/dessert.jpg",
+        "name": "Cream Cocktail",
+        "desc": "A chilled mix of fruits and cream, served smooth and refreshing."
+      },
+      {
+        "image": "img/sweets/download-4-1.jpg",
+        "name": "Lab e Khaas",
+        "desc": "A premium creamy dessert prepared with rich milk and dry fruits."
+      },
+      {
+        "image": "img/sweets/Rabrii.jpg",
+        "name": "Rabri Delight",
+        "desc": "Thick and creamy rabri served with sweet toppings for a luxurious finish."
+      },
+      {
+        "image": "img/sweets/download-2.jpg",
+        "name": "Gajar Halwa",
+        "desc": "Slow-cooked carrot halwa made with milk, ghee, and dry fruits."
+      },
+      {
+        "image": "img/sweets/Lauki-Halwa-_-Dudhi-ka-Halwa.jpg",
+        "name": "Loki Halwa",
+        "desc": "A smooth and mildly sweet halwa made from bottle gourd and milk."
+      },
+      {
+        "image": "img/sweets/Moong-dal-halwa.jpg",
+        "name": "Daal Halwa",
+        "desc": "Rich halwa prepared from lentils, ghee, and aromatic sweetness."
+      },
+      {
+        "image": "img/sweets/cashew-halwa-recipe-_kaju-halwa_mundri-halwa-Marudhuskitchen.jpg",
+        "name": "Kaju Halwa",
+        "desc": "A premium halwa made with cashews, offering a rich and nutty flavor."
+      },
+      {
+        "image": "img/sweets/Suji-Ka-Halwa-Recipe-Sooji-Halwa-Fun-FOOD-Frolic.jpg",
+        "name": "Suji Halwa",
+        "desc": "Classic semolina halwa cooked in ghee with traditional sweetness."
+      },
+      {
+        "image": "img/sweets/Gulab-Jamun-Recipe.jpg",
+        "name": "Gulab Jamun",
+        "desc": "Soft milk-based dumplings soaked in fragrant sugar syrup."
+      },
+      {
+        "image": "img/sweets/dahi-bary.jpg",
+        "name": "Dahi Bary",
+        "desc": "Soft lentil dumplings soaked in yogurt and topped with mild spices."
+      },
+      {
+        "image": "img/sweets/Jalebi.jpg",
+        "name": "Jalebi",
+        "desc": "Crispy spiral sweets soaked in sugar syrup, served warm and crunchy."
+      },
+      {
+        "image": "img/sweets/download-3-1.jpg",
+        "name": "Imerti",
+        "desc": "Traditional deep-fried sweet with a crisp texture and syrupy finish."
+      },
+      {
+        "image": "img/sweets/Cream-Dessert-Table-Stylish-Dessert-Inspiration.jpg",
+        "name": "Dessert Bar",
+        "desc": "An assorted dessert station offering a variety of sweet treats."
+      },
+      {
+        "image": "img/sweets/kunafa.jpg",
+        "name": "Kunafa",
+        "desc": "Middle Eastern dessert made with crispy pastry, cream filling, and sugar syrup."
+      },
+      {
+        "image": "img/rice/Zarda (Sweet Rice).jpg",
+        "name": "Zarda",
+        "desc": "Sweet saffron rice with nuts and dried fruits, a festive classic."
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "title": "Tea & Coffee",
+    "items": [
+      {
+        "image": "img/tea/How-to-Make-Authentic-Masala-Chai-at-Home_-A-Spiced-Indian-Tea-Recipe.jpg",
+        "name": "Chai",
+        "desc": "Traditional Pakistani tea brewed with milk and aromatic tea leaves."
+      },
+      {
+        "image": "img/tea/Gemini_Generated_Image_h8vipdh8vipdh8vi.png",
+        "name": "Chainak Chai",
+        "desc": "Strong and creamy tea prepared in a traditional chainak for a rich, authentic taste."
+      },
+      {
+        "image": "img/tea/What-happens-if-I-drink-green-tea-every-day_.jpg",
+        "name": "Green Tea",
+        "desc": "Light green tea infused with natural herbs for a refreshing experience."
+      },
+      {
+        "image": "img/tea/Kashmiri-Chai-_-Pink-Chai-–-A-Delightful-and-Creamy-Winter-Treat.jpg",
+        "name": "Kashmiri Chai",
+        "desc": "Classic pink tea with a mild nutty flavor, topped with crushed nuts."
+      },
+      {
+        "image": "img/tea/download-5-150x150.jpg",
+        "name": "Coffee",
+        "desc": "Freshly brewed coffee with a smooth aroma and rich taste."
+      },
+      {
+        "image": "img/tea/Espresso-Coffee-Recipe.jpg",
+        "name": "Espresso Coffee",
+        "desc": "Strong and concentrated coffee shot with bold flavor and rich crema."
+      }
+    ]
+  },
+  {
+    "id": "naan",
+    "title": "Naan & Tandoori Breads",
+    "items": [
+      {
+        "image": "img/roti/milky-naan.jpg",
+        "name": "Milky Naan",
+        "desc": "Crispy yet soft kulcha topped with sesame seeds and butter."
+      },
+      {
+        "image": "img/roti/taftaan.jpg",
+        "name": "Taftan",
+        "desc": "Lightly sweet and fluffy naan inspired by traditional Persian-style bread."
+      },
+      {
+        "image": "img/roti/Sheermal-300x225.jpg",
+        "name": "Sheermal",
+        "desc": "Soft saffron-flavored bread with a hint of sweetness and rich aroma."
+      },
+      {
+        "image": "img/roti/The-Best-Homemade-Roghni-Naan-Pakistani.jpg",
+        "name": "Roghni Kulcha",
+        "desc": "Tender beef strips stir-fried in a bold chili sauce with fresh vegetables."
+      },
+      {
+        "image": "img/roti/Gemini_Generated_Image_clso51clso51clso-1024x796.png",
+        "name": "Agra Shahi",
+        "desc": "Royal-style naan with a rich, soft texture and traditional flavor."
+      },
+      {
+        "image": "img/roti/download-6-1.jpg",
+        "name": "Live Tandoor",
+        "desc": "Fresh bread baked live in a traditional clay tandoor."
+      },
+      {
+        "image": "img/roti/puri.jpg",
+        "name": "Puri Paratha",
+        "desc": "Deep-fried flaky bread, crisp outside and soft inside."
+      },
+      {
+        "image": "img/roti/Step-by-Step-Guide-for-Perfect-Homemade-Chapati-Every-Time.jpg",
+        "name": "Chapati",
+        "desc": "Simple and soft whole wheat flatbread served fresh."
+      }
+    ]
+  },
+  {
+    "id": "salad",
+    "title": "Fresh Salad & Raita",
+    "items": [
+      {
+        "image": "img/salad/Garden-Salad_-A-Fresh-Summer-Recipe-BeCentsational.jpg",
+        "name": "Fresh Salad",
+        "desc": "A refreshing mix of seasonal vegetables served crisp and fresh."
+      },
+      {
+        "image": "img/salad/Delicious-Russian-Salad-Recipe-A-Classic-Vibrant-Dish.jpg",
+        "name": "Russian Salad",
+        "desc": "Creamy salad with vegetables and mild seasoning for a smooth taste."
+      },
+      {
+        "image": "img/salad/Creamy-fruit-salad.jpg",
+        "name": "Fruit Salad",
+        "desc": "Fresh seasonal fruits mixed for a light and refreshing dish."
+      },
+      {
+        "image": "img/salad/Raita.jpg",
+        "name": "Green Raita",
+        "desc": "Cool yogurt raita blended with fresh herbs and mild spices."
+      },
+      {
+        "image": "img/salad/Classic-Green-Chutney-_Healthy-ish-Happy.jpg",
+        "name": "Green Chutney",
+        "desc": "Fresh mint and coriander chutney with a tangy, spicy kick."
+      },
+      {
+        "image": "img/salad/Aloo-bukhara-chutney-_-Dried-plum-chutney-_-Aloo-bukhara-ki-chutney-Rumkis-Golden-Spoon.jpg",
+        "name": "Aloo Bukhara Chutney",
+        "desc": "Sweet and tangy plum chutney, perfect as a side dip."
+      },
+      {
+        "image": "img/salad/Mirchi-ka-Salan.jpg",
+        "name": "Hari Mirch Salan",
+        "desc": "Fresh green chilies served as a spicy accompaniment."
+      },
+      {
+        "image": "img/salad/Gemini_Generated_Image_grbzlmgrbzlmgrbz.png",
+        "name": "Baghaar e Baigan",
+        "desc": "Traditional eggplant dish cooked with rich spices and flavor."
+      }
+    ]
+  },
+  {
+    "id": "icecream",
+    "title": "Ice Cream & Qulfi",
+    "items": [
+      {
+        "image": "img/icecream/download-7.jpg",
+        "name": "Ice Cream",
+        "desc": "Traditional kulfi with a crunchy texture and rich, creamy taste."
+      },
+      {
+        "image": "img/icecream/Homemade-Coffee-Ice-Cream-Recipe_-A-Coffee-Lovers-Dream-1.jpg",
+        "name": "Live Cone",
+        "desc": "Freshly scooped ice cream served live in crispy waffle cones."
+      },
+      {
+        "image": "img/icecream/chocbar.jpg",
+        "name": "Choc Bar",
+        "desc": "Rich chocolate-coated ice cream bar with a smooth, creamy center."
+      },
+      {
+        "image": "img/icecream/Gemini_Generated_Image_27u36u27u36u27u3.png",
+        "name": "Crunch Qulfi",
+        "desc": "Tender beef strips stir-fried in a bold chili sauce with fresh vegetables."
+      },
+      {
+        "image": "img/icecream/badamkulfi.jpg",
+        "name": "Badam Qulfi",
+        "desc": "Classic kulfi infused with almond flavor for a rich and nutty taste."
+      },
+      {
+        "image": "img/icecream/Kesar-Pista-Kulfi-Recipe-Fun-FOOD-Frolic.jpg",
+        "name": "Pista Qulfi",
+        "desc": "Creamy kulfi blended with pistachio for an authentic, royal flavor."
+      }
+    ]
+  },
+  {
+    "id": "beverages",
+    "title": "Beverages",
+    "items": [
+      {
+        "image": "img/drinks/download-29.jpg",
+        "name": "Welcome Drinks",
+        "desc": "Refreshing chilled drinks served to warmly welcome your guests."
+      },
+      {
+        "image": "img/drinks/Refreshing-Drinks.jpg",
+        "name": "Flavoured Juices",
+        "desc": "A variety of fruit-flavored juices served chilled and refreshing."
+      },
+      {
+        "image": "img/drinks/download-8.jpg",
+        "name": "Fresh Juices",
+        "desc": "Freshly extracted fruit juices made from seasonal fruits."
+      },
+      {
+        "image": "img/drinks/milk.jpg",
+        "name": "Milk Shakes",
+        "desc": "Thick and creamy milk shakes blended with rich flavor."
+      },
+      {
+        "image": "img/drinks/Pakistani-Limca-With-Sprite.jpg",
+        "name": "Limca",
+        "desc": "Sparkling lemon-flavored soft drink served chilled."
+      },
+      {
+        "image": "img/drinks/do.jpg",
+        "name": "Soft Drinks",
+        "desc": "Assorted carbonated soft drinks served ice-cold."
+      }
+    ]
+  }
+]

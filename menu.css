@@ -1,0 +1,308 @@
+/*=======menu taste customers section======*/
+.menu-taste-section {
+    padding: 40px;
+    margin-top: 80px;
+    height: auto;
+}
+
+
+
+.menu-taste-title {
+    color: #8a6a00;
+    font-size: 70px;
+    text-align: center;
+    display: block;
+}
+
+.menu-taste-subheading {
+    margin: 10px 0px 10px 0;
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    display: block;
+    color: #1f5c35;
+}
+
+.menu-taste-description {
+    color: #1f5c35;
+    background-color: #48ff2817;
+    text-align: center;
+    margin-top: 10px;
+    line-height: 1.7;
+    font-size: 18px;
+}
+.taste-btn,
+.contact-btn {
+    margin-top: 20px;
+    background: #1f5c35;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 25px;
+    border: 2px solid #caa400;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.taste-btn-parent,
+.contact-btn-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.taste-btn:hover,
+.contact-btn:hover {
+    background: #001709;
+    color: white;
+
+}
+
+/*========Chefs special menu items=======*/
+.menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    margin: 50px;
+}
+
+.item-main-heading {
+    font-size: 70px;
+    text-align: center;
+    color: #8a6a00;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.line {
+    height: 3px;
+    width: 500px;
+    background-color: #8B6B00;
+}
+
+.icon {
+    font-size: 20px;
+    color: #8B6B00;
+}
+
+.item {
+    width: 100%;
+}
+
+.item .item-img {
+    width: 100%;
+}
+
+.item-img img {
+    height: 250px;
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.item-heading {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 30px;
+    color: #1f5c35;
+}
+
+.item-divider {
+    height: 2px;
+    background-color: #184f2c;
+}
+
+.item-description {
+    margin-top: 10px;
+    font-size: 18px;
+    text-align: center;
+    color: #184f2c;
+}
+
+/*===============contact button============*/
+.contact-btn-parent {
+    margin-top: 0px;
+    margin-bottom: 60px;
+}
+
+
+/*============responsive==============*/
+@media (max-width:900px) {
+.item-img img {
+    height: 200px;
+    width: 100%;
+}
+
+.item-heading {
+
+    font-size: 25px;
+
+}
+
+
+.item-description {
+    font-size: 15px;
+
+}
+
+}
+@media (max-width:800px) {
+.menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin: 50px;
+}
+.item-img img {
+    height: 200px;
+    width: 100%;
+}
+
+.item-heading {
+
+    font-size: 25px;
+
+}
+
+
+.item-description {
+    font-size: 15px;
+
+}
+
+}
+
+@media (max-width:650px) {
+.menu-taste-title {
+    font-size: 50px;
+
+}
+
+.menu-taste-subheading {
+
+    font-size: 20px;
+
+}
+
+.menu-taste-description {
+    line-height: 1.4;
+    font-size: 15px;
+}
+.taste-btn,
+.contact-btn {
+    padding: 12px 25px;
+    font-size: 15px;
+}
+.menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin: 50px;
+}
+.item-img img {
+    height: 200px;
+    width: 100%;
+}
+
+.item-heading {
+
+    font-size: 25px;
+
+}
+
+
+.item-description {
+    font-size: 13px;
+
+}
+.item-main-heading {
+    font-size: 55px;
+}
+}
+
+@media (max-width:560px) {
+.menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 30px;
+}
+.item-img img {
+    height: 150px;
+    width: 100%;
+}
+
+.item-heading {
+
+    font-size: 20px;
+
+}
+
+
+.item-description {
+    font-size: 13px;
+
+}
+.item-main-heading {
+    font-size: 45px;
+}
+}
+
+
+@media (max-width:500px){
+  .menu-taste-title {
+    font-size: 35px;
+
+}
+
+.menu-taste-subheading {
+
+    font-size: 15px;
+
+}
+
+.menu-taste-description {
+    line-height: 1.4;
+    font-size: 13px;
+}
+.taste-btn,
+.contact-btn {
+    padding: 8px 15px;
+    font-size: 15px;
+}  
+}
+@media (max-width:460px) {
+.menu-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px;
+}
+.item-img img {
+    height: 120px;
+    width: 100%;
+}
+
+.item-heading {
+
+    font-size: 20px;
+
+}
+
+
+.item-description {
+    font-size: 11px;
+
+}
+.item-main-heading {
+    font-size: 35px;
+}
+}
